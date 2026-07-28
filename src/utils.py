@@ -11,7 +11,7 @@ from retriever import FaissRetriever
 
 # Below this cosine-similarity score, the top retrieved chunk is considered
 # too weak to answer confidently, and the agent abstains instead of guessing.
-NO_ANSWER_THRESHOLD = 0.35
+NO_ANSWER_THRESHOLD = 0.45
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PROJECT_ROOT = os.path.dirname(HERE)
